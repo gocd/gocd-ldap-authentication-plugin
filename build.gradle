@@ -91,9 +91,6 @@ dependencies {
     implementation('org.apache.mina:mina-core:2.2.10') {
       because 'api-ldap-client-api uses an older version with reported vulnerabilities'
     }
-    implementation('org.apache.commons:commons-lang3:3.22.0') {
-      because 'api-ldap-client-api uses an older version with reported vulnerabilities'
-    }
     implementation('com.github.ben-manes.caffeine:caffeine:3.3.1') {
       because 'api-ldap-client-api uses v2 which still uses sun.misc.unsafe'
     }
