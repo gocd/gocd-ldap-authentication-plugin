@@ -65,8 +65,8 @@ tasks.withType(JavaCompile).configureEach {
 
 ext {
   deps = [
-    gocdPluginApi : 'cd.go.plugin:go-plugin-api:26.1.0',
-    gocdPluginBase: 'cd.go.plugin.base:gocd-plugin-base:2.0.2',
+    gocdPluginApi : 'cd.go.plugin:go-plugin-api:26.2.0',
+    gocdPluginBase: 'cd.go.plugin.base:gocd-plugin-base:2.0.3',
     apacheDsApi   : 'org.apache.directory.api:api-ldap-client-api:2.1.9',
     apacheDsServer: 'org.apache.directory.server:apacheds-core-integ:2.0.0.AM27',
   ]
@@ -91,7 +91,7 @@ dependencies {
     implementation('org.apache.mina:mina-core:2.2.10') {
       because 'api-ldap-client-api uses an older version with reported vulnerabilities'
     }
-    implementation('org.apache.commons:commons-lang3:3.21.0') {
+    implementation('org.apache.commons:commons-lang3:3.22.0') {
       because 'api-ldap-client-api uses an older version with reported vulnerabilities'
     }
     implementation('com.github.ben-manes.caffeine:caffeine:3.3.1') {
@@ -110,7 +110,7 @@ dependencies {
 
   testImplementation project.deps.gocdPluginApi
   testImplementation(testFixtures(project.deps.gocdPluginBase))
-  testImplementation 'org.mockito:mockito-core:5.24.0'
+  testImplementation 'org.mockito:mockito-core:5.25.0'
   testImplementation 'org.skyscreamer:jsonassert:1.5.3'
   testImplementation 'org.assertj:assertj-core:3.27.7'
   testImplementation platform('org.junit:junit-bom:6.1.3')
