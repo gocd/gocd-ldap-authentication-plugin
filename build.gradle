@@ -66,7 +66,7 @@ tasks.withType(JavaCompile).configureEach {
 ext {
   deps = [
     gocdPluginApi : 'cd.go.plugin:go-plugin-api:26.2.0',
-    gocdPluginBase: 'cd.go.plugin.base:gocd-plugin-base:2.0.3',
+    gocdPluginBase: 'cd.go.plugin.base:gocd-plugin-base:2.0.4',
     apacheDsApi   : 'org.apache.directory.api:api-ldap-client-api:2.1.9',
     apacheDsServer: 'org.apache.directory.server:apacheds-core-integ:2.0.0.AM27',
   ]
